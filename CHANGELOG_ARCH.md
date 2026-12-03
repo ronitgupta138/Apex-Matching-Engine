@@ -3,3 +3,4 @@
 - [3] test: add deterministic concurrency test for limit orders
 - [4] refactor: optimize price-time priority matching with primitives
 - [5] feat: add real-time market depth and ticker broadcast listeners
+- [6] docs: add low-latency architecture guide and memory analysis
