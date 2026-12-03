@@ -1,1 +1,2 @@
 - [1] perf: implement cache-line padding on order book price nodes
+- [2] feat: add lock-free ring buffer for order queue ingestion
