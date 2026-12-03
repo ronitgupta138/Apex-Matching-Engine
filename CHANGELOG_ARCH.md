@@ -2,3 +2,4 @@
 - [2] feat: add lock-free ring buffer for order queue ingestion
 - [3] test: add deterministic concurrency test for limit orders
 - [4] refactor: optimize price-time priority matching with primitives
+- [5] feat: add real-time market depth and ticker broadcast listeners
