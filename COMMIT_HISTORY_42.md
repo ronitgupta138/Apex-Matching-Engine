@@ -2,3 +2,4 @@
 - feat(match): price-time priority loop
 - feat(memory): off-heap ring buffer
 - test(concurrency): race condition stress tests
+- perf(gc): eliminate hot-path allocations
