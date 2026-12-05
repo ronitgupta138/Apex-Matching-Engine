@@ -1,2 +1,3 @@
 - feat(order): lock-free limit order book
 - feat(match): price-time priority loop
+- feat(memory): off-heap ring buffer
