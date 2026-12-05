@@ -3,3 +3,4 @@
 - feat(memory): off-heap ring buffer
 - test(concurrency): race condition stress tests
 - perf(gc): eliminate hot-path allocations
+- bench(latency): sub-ms micro-benchmarks
