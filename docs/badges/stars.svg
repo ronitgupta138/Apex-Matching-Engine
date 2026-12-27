@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="22" role="img" aria-label="GitHub Stars: 70">
+  <rect width="96" height="22" rx="3" fill="#1e293b"/>
+  <rect x="62" width="34" height="22" rx="3" fill="#0891b2"/>
+  <rect x="62" width="4" height="22" fill="#0891b2"/>
+  <g fill="#f8fafc" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11" font-weight="600">
+    <text x="31.0" y="15">★ Stars</text>
+    <text x="79.0" y="15">70</text>
+  </g>
+</svg>
